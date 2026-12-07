@@ -1,0 +1,315 @@
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Comandato - Feed productos (corregido para MailUp) (Grupo 1)</title>
+    <link>https://www.comandato.com</link>
+    <description>Feed RSS con media:content para que MailUp muestre imágenes con [feed_mediacontent]</description>
+    <language>es-EC</language>
+
+    <!-- ITEM 1 -->
+    <item>
+      <id><![CDATA[ 575 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 575 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/239889_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/239889_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/239889_2 ]]></image>
+
+      <title><![CDATA[ Refrigeradora 568L Side by Side RI-7568D CR Indurama 100065829 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/refrigeradora-568l-side-by-side-ri-7568d-cr-indurama/p?idsku=575 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Refrigeradoras ]]></category>
+
+      <description><![CDATA[ $ 796.95 ]]></description>
+    </item>
+
+    <!-- ITEM 2 -->
+    <item>
+      <id><![CDATA[ 294 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 294 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/237103_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/237103_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/237103_2 ]]></image>
+
+      <title><![CDATA[ Refrigeradora 415L Top Freezer RMP415YEU Mabe 100065090 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/refrigeradora-mabe-top-freezer--inox-415-litros-rmp415yeu/p?idsku=294 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Refrigeradoras ]]></category>
+
+      <description><![CDATA[ $ 619.93 ]]></description>
+    </item>
+
+    <!-- ITEM 3 -->
+    <item>
+      <id><![CDATA[ 530 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 530 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/240233_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/240233_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/240233_2 ]]></image>
+
+      <title><![CDATA[ Refrigeradora 390L Top Mount RI-480 MF QZ INV Indurama 100065825 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/refrigeradora-390l-top-mount-ri-480-mf-qz-inv-indurama/p?idsku=530 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Refrigeradoras ]]></category>
+
+      <description><![CDATA[ $ 636.00 ]]></description>
+    </item>
+
+    <!-- ITEM 4 -->
+    <item>
+      <id><![CDATA[ 572 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 572 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/239800_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/239800_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/239800_2 ]]></image>
+
+      <title><![CDATA[ Refrigeradora 390L Top Mount RI-480 CR QZ Indurama 100065853 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/refrigeradora-390l-top-mount-ri-480-cr-qz-indurama/p?idsku=572 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Refrigeradoras ]]></category>
+
+      <description><![CDATA[ $ 599.00 ]]></description>
+    </item>
+
+    <!-- ITEM 5 -->
+    <item>
+      <id><![CDATA[ 613 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 613 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/240338_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/240338_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/240338_2 ]]></image>
+
+      <title><![CDATA[ Refrigeradora 388L Top Mount RI-475 MF QZ Indurama 100065957 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/refrigeradora-388l-top-mount-ri-475-mf-qz-indurama/p?idsku=613 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Refrigeradoras ]]></category>
+
+      <description><![CDATA[ $ 593.98 ]]></description>
+    </item>
+
+    <!-- ITEM 6 -->
+    <item>
+      <id><![CDATA[ 568 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 568 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/239718_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/239718_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/239718_2 ]]></image>
+
+      <title><![CDATA[ Refrigeradora 300L Top Freezer RI-380 AVANT PLUS Indurama 100065852 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/refrigeradora-300l-top-freezer-ri-380-avant-plus-indurama/p?idsku=568 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Refrigeradoras ]]></category>
+
+      <description><![CDATA[ $ 457.02 ]]></description>
+    </item>
+
+    <!-- ITEM 7 -->
+    <item>
+      <id><![CDATA[ 313 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 313 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/237211_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/237211_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/237211_2 ]]></image>
+
+      <title><![CDATA[ Refrigeradora 264L Top Freezer 264PHET 264L Durex 100065227 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/refrigeradora-durex-top-freezer-264-litros-264phet-264l/p?idsku=313 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Refrigeradoras ]]></category>
+
+      <description><![CDATA[ $ 389.01 ]]></description>
+    </item>
+
+    <!-- ITEM 8 -->
+    <item>
+      <id><![CDATA[ 694 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 694 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/241281_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/241281_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/241281_2 ]]></image>
+
+      <title><![CDATA[ Lavadora automatica 18KG EWIY18F7XSZX Onix Electrolux 100066283 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/lavadora-automatica-18kg-ewiy18f7xszx-onix-electrolux/p?idsku=694 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Lavado y Secado ]]></category>
+
+      <description><![CDATA[ $ 440.05 ]]></description>
+    </item>
+
+    <!-- ITEM 9 -->
+    <item>
+      <id><![CDATA[ 242 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 242 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/236774_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/236774_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/236774_2 ]]></image>
+
+      <title><![CDATA[ Lavadora 18KG Semiautomática LMDX8124HBAB0 Mabe 100064595 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/lavadora-semiautomatica-mabe-doble-tina-color-blanco-18kg-lmdx8124hbab0/p?idsku=242 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Lavado y Secado ]]></category>
+
+      <description><![CDATA[ $ 266.00 ]]></description>
+    </item>
+
+    <!-- ITEM 10 -->
+    <item>
+      <id><![CDATA[ 107 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 107 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/236270_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/236270_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/236270_2 ]]></image>
+
+      <title><![CDATA[ Lavadora 16KG Semiautomática LMDX6124HBAB0 Mabe 100062038 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/lavadora-semiautomatica-mabe-lmdx6124hbab0-16-kg-color-blanco/p?idsku=107 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Lavado y Secado ]]></category>
+
+      <description><![CDATA[ $ 230.02 ]]></description>
+    </item>
+
+    <!-- ITEM 11 -->
+    <item>
+      <id><![CDATA[ 142 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 142 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/236391_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/236391_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/236391_2 ]]></image>
+
+      <title><![CDATA[ Lavadora 15KG Semiautomática LRI-15BLSA Indurama 100063937 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/lavadora-semiautomatica-indurama-lri-15blsa-15kg/p?idsku=142 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Lavado y Secado ]]></category>
+
+      <description><![CDATA[ $ 288.01 ]]></description>
+    </item>
+
+    <!-- ITEM 12 -->
+    <item>
+      <id><![CDATA[ 645 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 645 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/240628_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/240628_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/240628_2 ]]></image>
+
+      <title><![CDATA[ Cocina a Gas 6Q Sorrento Maxgrill Zafiro Indurama 100066170 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/cocina-a-gas-6q-sorrento-maxgrill-zafiro-indurama/p?idsku=645 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Cocinas ]]></category>
+
+      <description><![CDATA[ $ 435.95 ]]></description>
+    </item>
+
+    <!-- ITEM 13 -->
+    <item>
+      <id><![CDATA[ 646 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 646 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/240632_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/240632_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/240632_2 ]]></image>
+
+      <title><![CDATA[ Cocina a Gas 6Q Galicia Zafiro Indurama 100066171 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/cocina-a-gas-6q-galicia-zafiro-indurama/p?idsku=646 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Cocinas ]]></category>
+
+      <description><![CDATA[ $ 417.98 ]]></description>
+    </item>
+
+    <!-- ITEM 14 -->
+    <item>
+      <id><![CDATA[ 647 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 647 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/240638_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/240638_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/240638_2 ]]></image>
+
+      <title><![CDATA[ Cocina a Gas 4Q Milán Zafiro Indurama 100066173 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/cocina-a-gas-4q-milan-zafiro-indurama/p?idsku=647 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Cocinas ]]></category>
+
+      <description><![CDATA[ $ 309.98 ]]></description>
+    </item>
+
+    <!-- ITEM 15 -->
+    <item>
+      <id><![CDATA[ 125 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 125 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/238862_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/238862_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/238862_2 ]]></image>
+
+      <title><![CDATA[ Cocina a Gas 4Q Cadiz Spazio Indurama 100063862 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/cocina-a-gas-indurama-cadiz-spazio-4-hornillas/p?idsku=125 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Electrodomésticos > Cocinas ]]></category>
+
+      <description><![CDATA[ $ 188.99 ]]></description>
+    </item>
+
+    <!-- ITEM 16 -->
+    <item>
+      <id><![CDATA[ 579 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 579 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/239931_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/239931_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/239931_2 ]]></image>
+
+      <title><![CDATA[ Televisor 75" 4K UHD Tizen UN75U8000FPCZE Samsung 100065841 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/televisor-75-4k-uhd-tizen--un75u8000fpcze-samsung/p?idsku=579 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Tecnología > Televisores ]]></category>
+
+      <description><![CDATA[ $ 1090.92 ]]></description>
+    </item>
+
+    <!-- ITEM 17 -->
+    <item>
+      <id><![CDATA[ 468 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 468 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/238510_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/238510_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/238510_2 ]]></image>
+
+      <title><![CDATA[ Televisor 43" 4K UHD webOS 43UA7500PSA LG 100065650 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/televisor-lg-uhd-ai-thinq-4k-webos-43-43ua7500psa/p?idsku=468 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Tecnología > Televisores ]]></category>
+
+      <description><![CDATA[ $ 356.03 ]]></description>
+    </item>
+
+    <!-- ITEM 18 -->
+    <item>
+      <id><![CDATA[ 676 ]]></id>
+      <guid isPermaLink="false"><![CDATA[ 676 ]]></guid>
+
+      <media:content url="https://comandato.vteximg.com.br/arquivos/ids/241101_2" medium="image" type="image/jpeg"/>
+      <media:thumbnail url="https://comandato.vteximg.com.br/arquivos/ids/241101_2" width="384" height="288" credit="Image"/>
+      <image><![CDATA[ https://comandato.vteximg.com.br/arquivos/ids/241101_2 ]]></image>
+
+      <title><![CDATA[ Televisor 32" HD Google TV 32MKNHD Motorola 100066249 ]]></title>
+      <link><![CDATA[ https://www.comandato.com/televisor-32--hd-google-tv-32mknhd-motorola-1/p?idsku=676 ]]></link>
+      <linkText><![CDATA[ COMPRAR ]]></linkText>
+      <category><![CDATA[ Tecnología > Televisores ]]></category>
+
+      <description><![CDATA[ $ 188.99 ]]></description>
+    </item>
+
+  </channel>
+</rss>
